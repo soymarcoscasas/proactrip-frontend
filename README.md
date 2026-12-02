@@ -160,7 +160,16 @@ Pensado para Vercel. En producción hay que definir `NEXT_PUBLIC_API_URL` con la
 
 ---
 
-## Créditos
+## Autoría
 
-- **Frontend:** Marcos Casas.
-- **Backend:** Marco Antonio ([@soyAurelio](https://github.com/soyAurelio)), en [ProacTrip/Backend](https://github.com/ProacTrip/Backend).
+- **Frontend: Marcos Casas** ([@soymarcoscasas](https://github.com/soymarcoscasas)).
+  Diseño de la interfaz, páginas, formularios y lógica de cliente.
+- **Backend (API en Go): Marco Antonio** ([@soyAurelio](https://github.com/soyAurelio)),
+  en [ProacTrip/Backend](https://github.com/ProacTrip/Backend).
+
+> **Nota sobre el historial de commits.** Desarrollé el frontend en local entre
+> enero y mayo de 2026. En la fase de integración entregué mi código a mi compañero
+> en un archivo comprimido, y fue él quien lo subió y lo conectó con la API desde su
+> cuenta, con ajustes de integración (conexión de datos con la API, autenticación y
+> tiempo real) que en algunas páginas fueron grandes. Por eso muchos commits de mayo
+> figuran a su nombre, aunque el diseño, la base y desarrollo del frontend son míos.
